@@ -1,29 +1,33 @@
 ## 👋 Hi, I'm Dimitrios
 
-🎓 **Electrical & Computer Engineering** student in Greece  
-📊 **Aspiring Data Analyst** passionate about turning raw data into actionable insights  
-🔍 Currently building projects in data analysis, visualization & machine learning
+🎓 Final-year **Electrical & Computer Engineering** student at the University of Peloponnese (Greece)
+🤖 I build data and AI solutions with Python, SQL and AI tools (Claude, ChatGPT, Cursor)
+🎯 Aiming for **Forward Deployed Engineer** work: sitting with the people who use a system, understanding the problem, and shipping what actually helps
 
 ---
 
-### 🛠️ Tech Stack
+### 📂 Featured projects
 
-**Languages:** Python, SQL, Java  
-**Data Analysis:** Pandas, NumPy, Scikit-learn  
-**Visualization:** Matplotlib, Seaborn  
-**Tools:** Jupyter Notebook, Git, VS Code
+| Project | What it does | Stack |
+|---|---|---|
+| [olist-sales-dashboard](https://github.com/Gt0s/olist-sales-dashboard) | Power BI dashboard on 99K real e-commerce orders: revenue trends, top states, and why late deliveries cut ratings from 4.3 to 2.3 stars | Python (pandas), Power BI, DAX |
+| [emotion-recognition-system](https://github.com/Gt0s/emotion-recognition-system) | Separates angry from sad speech using audio features (MFCC, pitch, energy) and PCA | Python, Librosa, scikit-learn |
+| [job-market-analyzer](https://github.com/Gt0s/job-market-analyzer) | Counts which technical skills job postings ask for and charts the results | Python, pandas, Matplotlib |
+| [movie-app-java](https://github.com/Gt0s/movie-app-java) | Desktop app to store, search and rate movies and series | Java, JavaFX |
 
 ---
 
-### 📈 What I'm working on
+### 🛠️ Tech stack
 
-- Sharpening my SQL skills through hands-on projects  
-- Exploring real-world datasets to practice EDA & storytelling  
-- Learning Power BI / Tableau for interactive dashboards
+**Languages:** Python, SQL, Java
+**Data:** pandas, NumPy, scikit-learn
+**Visualization:** Power BI (DAX), Matplotlib, Seaborn
+**AI tools:** Claude, ChatGPT, Cursor
+**Tools:** Jupyter, Git, VS Code
 
 ---
 
 ### 📫 Let's connect
 
-- 💼 LinkedIn: www.linkedin.com/in/jim-gtos
-- 📧 Email: jimgian200@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/jim-gtos)
+- 📧 jimgian200@gmail.com
